@@ -1,69 +1,51 @@
-# 👋 Hi There! I'm Yakhe Kenneth Sugiharto
-
-I'm currently pursuing a Computer Science Dual Degree at **Atmajaya University Indonesia** and **Nanjing Xiaozhuang University China**.
-
-I enjoy building across the full stack — from mobile apps and web interfaces to backend systems and UI/UX design. I'm drawn to understanding how technology works at a deeper level, and I'm always on the lookout for the next thing worth learning.
-
-## 🛠️ Tech Stack
-
-**Languages**  
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-**Frameworks & Tools**  
-![SwiftUI](https://img.shields.io/badge/SwiftUI-000000?style=for-the-badge&logo=swift&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Jakarta EE](https://img.shields.io/badge/Jakarta%20EE-005571?style=for-the-badge&logo=eclipseide&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
-**Exploring & Curious About**  
-![Agentic AI](https://img.shields.io/badge/Agentic%20AI-412991?style=for-the-badge&logo=anthropic&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-%23363636.svg?style=for-the-badge&logo=solidity&logoColor=white)
-![Web3.js](https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white)
-![Ethereum](https://img.shields.io/badge/Ethereum-%233C3C3D.svg?style=for-the-badge&logo=ethereum&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Y-Kenneth&theme=radical&hide_border=true" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Y-Kenneth&layout=compact&theme=radical&hide_border=true" height="165">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg"><img alt="Yakhe Kenneth Sugiharto — AI & Full-Stack Developer" src="./assets/banner-dark.svg"></picture>
 </p>
 
----
+## 👋 About
 
-## 📈 Activity Graph
+I'm a **Software Engineering** student in a double-degree program between **Universitas Atma Jaya Yogyakarta** 🇮🇩 and **Nanjing Xiaozhuang University** 🇨🇳, graduating in **June 2027**. I build full-stack web, Java backends and iOS apps, and I connect them to AI: multi-agent systems with CrewAI, RAG pipelines and on-device machine learning.
 
-[![Kenneth's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Y-Kenneth&theme=react-dark)](https://github.com/ashutosh00710/github-readme-activity-graph)
+## 🔭 Now
 
----
+- 🌐 Contributing to the **PPIT Nanjing web portal** as one of a **4-person team** in the association's tech division — live at [nanjing.ppitiongkok.com](https://nanjing.ppitiongkok.com)
+- 🧪 Working on my **graduation thesis** in computer vision: pill imprint recognition
+- 🎯 **Open to work** — software engineering and AI roles in China, on-site, hybrid or remote
 
-## 💬 Dev Quote of the Day
+## 🚀 Featured projects
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-</p>
+<table>
+<tr>
+<td width="50%"><a href="https://nanjing.ppitiongkok.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-ppit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-ppit-light.svg"><img alt="PPIT Nanjing Web Portal — team project" src="./assets/card-ppit-dark.svg"></picture></a></td>
+<td width="50%"><a href="https://github.com/Y-Kenneth/cityfit-ios-project-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-cityfit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-cityfit-light.svg"><img alt="CityFit" src="./assets/card-cityfit-dark.svg"></picture></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/Y-Kenneth/fitness-coach-ios-app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fitnesscoach-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-fitnesscoach-light.svg"><img alt="FitnessCoach" src="./assets/card-fitnesscoach-dark.svg"></picture></a></td>
+<td width="50%"><a href="https://github.com/Y-Kenneth/Multilingual-RAG-Based-Video-Transcript-QA-System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-rag-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-rag-light.svg"><img alt="Multilingual RAG Video QA" src="./assets/card-rag-dark.svg"></picture></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/Y-Kenneth/linju-find-housing-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-linju-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-linju-light.svg"><img alt="Linju Find" src="./assets/card-linju-dark.svg"></picture></a></td>
+<td width="50%"><a href="https://github.com/Y-Kenneth/Java-OOP-Pharmacy-Management-System"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-pharmacy-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-pharmacy-light.svg"><img alt="Pharmacy Management System" src="./assets/card-pharmacy-dark.svg"></picture></a></td>
+</tr>
+</table>
 
----
+## 🛠️ Tech stack
 
-## 🙋 Visitors
+| | |
+|---|---|
+| **AI** | <img src="https://skillicons.dev/icons?i=python" height="36" alt="Python"> &nbsp;CrewAI · RAG · ChromaDB · CoreML · LLM APIs |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind" height="36" alt="Next.js, React, TypeScript, Tailwind"> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=java,spring,flask,postgres,mysql" height="36" alt="Java, Spring, Flask, PostgreSQL, MySQL"> |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=swift,firebase" height="36" alt="Swift, Firebase"> &nbsp;SwiftUI · MapKit · HealthKit |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vercel,figma" height="36" alt="Git, GitHub, Vercel, Figma"> |
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Y-Kenneth&style=for-the-badge&color=blueviolet" />
-</p>
+## 🏆 Awards
 
----
+- 🥉 **3rd Prize** — Algorithm & AIGC Computer Design Competition, Nanjing Xiaozhuang University (2026)
+- 🎓 **100% Scholarship** — Nanjing Xiaozhuang University (2025–2026)
+- 💻 **4th Place** — Programming Contest, Universitas Atma Jaya Yogyakarta (2024)
 
-## 🎯 Fun Fact
+## 📫 Get in touch
 
-I'm a CS student living between two countries — studying in **Nanjing, China** while calling **Indonesia** home. Switching between two languages, two cultures, and two universities has taught me to adapt fast and stay curious. That same mindset is what drives me to keep exploring new tech, whether it's shipping a new programming language or new framework environment.
-
----
-
-<p align="center">
-  <i>Thanks for stopping by — feel free to explore my repos below! 👇</i>
-</p>
+<a href="https://www.linkedin.com/in/yakhe-kenneth-sugiharto-771971286/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:kenstudy12379@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>

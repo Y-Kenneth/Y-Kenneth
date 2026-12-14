@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 230" width="560" height="230" role="img" aria-label="Multilingual RAG Video QA">
+  <title>Multilingual RAG Video QA</title>
+  <defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#d0d7de"/></pattern></defs>
+  <rect x="1" y="1" width="558" height="228" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="1" y="1" width="558" height="228" rx="12" fill="url(#dots)" opacity=".5"/>
+  <rect x="14" y="14" width="532" height="202" fill="#bf3989" opacity=".05"/>
+  <rect x="14" y="14" width="532" height="202" fill="none" stroke="#bf3989" stroke-width="2"/>
+  <rect x="13" y="14" width="178" height="24" fill="#bf3989"/>
+  <text x="22" y="31" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="600" fill="#ffffff" xml:space="preserve">project · ai   0.96</text>
+  <text x="28" y="84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#1f2328">Multilingual RAG Video QA</text>
+  <text x="28" y="118" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#59636e">Ask questions about YouTube videos in</text>
+  <text x="28" y="141" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#59636e">any language, grounded in the transcript.</text>
+  <rect x="28" y="168" width="78" height="30" rx="15" fill="#f6f8fa" stroke="#d0d7de"/><text x="67" y="188" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2328">Python</text><rect x="115.6" y="168" width="95" height="30" rx="15" fill="#f6f8fa" stroke="#d0d7de"/><text x="163" y="188" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2328">ChromaDB</text><rect x="220.39999999999998" y="168" width="103" height="30" rx="15" fill="#f6f8fa" stroke="#d0d7de"/><text x="272" y="188" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2328">Llama 3.3</text>
+  
+  <text x="530" y="190" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="600" fill="#bf3989">view repo →</text>
+</svg>
