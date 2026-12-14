@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-v3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/banner-v3-light.svg"><img alt="Yakhe Kenneth Sugiharto — AI & Full-Stack Developer" src="./assets/banner-v3-dark.svg"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-v4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/banner-v4-light.svg"><img alt="Yakhe Kenneth Sugiharto — AI & Full-Stack Developer" src="./assets/banner-v4-dark.svg"></picture>
 </p>
 
 ## 👋 About
