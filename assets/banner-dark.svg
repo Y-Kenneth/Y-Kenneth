@@ -126,8 +126,8 @@
     <rect class="d5f" x="890" y="112" width="260" height="196" fill="#bc8cff" opacity="0"/>
     <path class="d5b" d="M890 112 H1150 V308 H890 Z" pathLength="100" fill="none" stroke="#bc8cff" stroke-width="2.5" stroke-dasharray="100" stroke-dashoffset="100"/>
     <g class="d5l" opacity="0">
-      <rect x="888.75" y="86" width="261" height="26" fill="#bc8cff"/>
-      <text x="899" y="104" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="600" fill="#0d1117" xml:space="preserve">pill_imprint · thesis   0.97</text>
+      <rect x="888.75" y="86" width="218" height="26" fill="#bc8cff"/>
+      <text x="899" y="104" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="600" fill="#0d1117" xml:space="preserve">pill_id · thesis   0.97</text>
     </g>
   </g>
 

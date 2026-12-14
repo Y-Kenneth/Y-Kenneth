@@ -9,7 +9,7 @@ I'm a **Software Engineering** student in a double-degree program between **Univ
 ## 🔭 Now
 
 - 🌐 Contributing to the **PPIT Nanjing web portal** as one of a **4-person team** in the association's tech division — live at [nanjing.ppitiongkok.com](https://nanjing.ppitiongkok.com)
-- 🧪 Working on my **graduation thesis** in computer vision: pill imprint recognition
+- 🧪 Working on my **graduation thesis** in computer vision: **medication pill identification** that stays accurate when lighting and background change
 - 🎯 **Open to work** — software engineering and AI roles in China, on-site, hybrid or remote
 
 ## 🚀 Featured projects
